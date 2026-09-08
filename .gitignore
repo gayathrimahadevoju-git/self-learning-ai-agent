@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+credentials.json
+client_secret*.json
+token.json
+
+# Qdrant local database
+qdrant_storage/
+qdrant_storage_768_backup/
+qdrant_storage_old/
+document_qdrant_storage/
+
+# Logs / temporary files
+reminder_debug.txt
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
